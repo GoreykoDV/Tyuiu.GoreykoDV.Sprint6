@@ -4,4 +4,15 @@
     <Project Path="Tyuiu.GoreykoDV.Sprint6.Task0.V9.Test/Tyuiu.GoreykoDV.Sprint6.Task0.V9.Test.csproj" />
     <Project Path="Tyuiu.GoreykoDV.Sprint6.Task0.V9/Tyuiu.GoreykoDV.Sprint6.Task0.V9.csproj" />
   </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.GoreykoDV.Sprint6.Task1.V21.Lib/Tyuiu.GoreykoDV.Sprint6.Task1.V21.Lib.csproj" Id="99360b0c-9f7c-4da1-b7bd-797876f47e68" />
+    <Project Path="Tyuiu.GoreykoDV.Sprint6.Task1.V21.Test/Tyuiu.GoreykoDV.Sprint6.Task1.V21.Test.csproj" Id="7a83cb10-528a-441b-ac3c-ba078b8b2997" />
+    <Project Path="Tyuiu.GoreykoDV.Sprint6.Task1.V21/Tyuiu.GoreykoDV.Sprint6.Task1.V21.csproj" Id="5cc0468f-8749-419d-9d4d-25c6118ebbaf" />
+  </Folder>
+  <Folder Name="/Task2/" />
+  <Folder Name="/Task3/" />
+  <Folder Name="/Task4/" />
+  <Folder Name="/Task5/" />
+  <Folder Name="/Task6/" />
+  <Folder Name="/Task7/" />
 </Solution>
