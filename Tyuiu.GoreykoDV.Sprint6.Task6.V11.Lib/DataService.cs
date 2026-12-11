@@ -14,10 +14,14 @@ namespace Tyuiu.GoreykoDV.Sprint6.Task6.V11.Lib
                 if (string.IsNullOrWhiteSpace(line)) continue;
 
                 string[] words = line.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
-
-                if (words.Length > 0)
+                                
+                if (words.Length >= 2)
+                {                    
+                    result += words[words.Length - 2] + " ";
+                }
+                else if (words.Length == 1)
                 {
-                    result += words[words.Length - 1] + " ";
+                    result += words[0] + " ";
                 }
             }
 

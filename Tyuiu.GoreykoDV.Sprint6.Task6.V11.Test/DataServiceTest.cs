@@ -20,7 +20,7 @@ namespace Tyuiu.GoreykoDV.Sprint6.Task6.V11.Test
 
             string res = ds.CollectTextFromFile(tempPath);
 
-            string expected = "dwCKLDzrngpZmJ JmSRt gRwqYNbPcwgQilXS";
+            string expected = "btwMCZUcB PADUsjhlu JmjQKHd";
 
             Assert.AreEqual(expected, res);
 
